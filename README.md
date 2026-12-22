@@ -2,13 +2,6 @@
   <a href="https://muriloai.dev.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" /><img src="./assets/banner-dark.png" width="100%" alt="MAI dev: Full Stack .NET e Angular. Sistemas que continuam funcionando enquanto mudam." /></picture></a>
 </p>
 
-<h1 align="center">Murilo de Abreu Inácio</h1>
-
-<p align="center">
-  <strong>Desenvolvedor Full Stack .NET e Angular</strong><br />
-  C# · ASP.NET Web API · Angular/TypeScript · SQL Server
-</p>
-
 <p align="center">
   <a href="https://muriloai.dev.br/">Portfólio</a> ·
   <a href="https://www.linkedin.com/in/muriloabreuinacio/">LinkedIn</a> ·
@@ -16,23 +9,22 @@
   <a href="https://learn.microsoft.com/pt-br/credentials/certifications/azure-fundamentals/">AZ-900</a>
 </p>
 
----
-
 ## Sobre mim
 
-Atuo na criação e evolução de sistemas de negócio, com maior profundidade em **C#/.NET**, **APIs REST**, **Angular/TypeScript** e **SQL Server**. Meu trabalho combina manutenção de legado, regras de negócio, integrações e testes automatizados.
+Sou Murilo, desenvolvedor full stack. Desenvolvo e modernizo sistemas de negócio com **C#/.NET, Angular e SQL Server**, do banco de dados e das APIs REST às telas usadas na operação.
 
-Em um ERP para operadoras de saúde, trabalhei na manutenção do back-end e do front-end corporativo: centralizei validações compartilhadas, padronizei o tratamento de exceções sem expor detalhes do banco, modernizei telas e conduzi a evolução do **Angular 7 para o 14**.
+Em um ERP para operadoras de saúde, centralizei em **C#** validações que precisavam ser configuradas em vários processos e acompanhei a homologação com a especialista de negócio. Também conduzi a migração do **Angular 7 para o 14** e desenvolvi componentes que montavam formulários a partir dos metadados das APIs.
 
-Em uma plataforma de fretes, integrei o **PagSeguro** e usei o código de cada recarga para impedir que uma notificação repetida gerasse crédito em dobro. Nos projetos próprios, desenvolvo APIs e aplicações com **ASP.NET Core**, **.NET 8** e **.NET 10**, escolhendo testes, mensageria e observabilidade conforme o objetivo de cada solução.
+Em uma plataforma de fretes, integrei o **PagSeguro** e usei o identificador da recarga para evitar crédito em duplicidade quando chegava uma notificação repetida. Nos projetos próprios, desenvolvo APIs e aplicações com **ASP.NET Core em .NET 8 e .NET 10**.
 
-Também tenho experiência anterior com **PHP/MySQL** e **Windows Forms**.
+## Tecnologias
 
-## Stack principal
+**Sistemas em produção**
 
-- **Sistemas corporativos:** C# · .NET Framework · ASP.NET Web API · Angular · TypeScript · RxJS · SQL Server
-- **Projetos próprios:** ASP.NET Core · EF Core · .NET 8/10 · OpenAPI · xUnit · RabbitMQ · OpenTelemetry
-- **Qualidade e entrega:** Jasmine · Karma · Cypress · MSTest · GitHub Actions · Docker
-- **Experiência complementar:** PHP · MySQL · Astro · Sass/SCSS
+![C#](https://img.shields.io/badge/C%23-4C1D95?style=flat-square) ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Web API](https://img.shields.io/badge/ASP.NET%20Web%20API-432874?style=flat-square) ![Angular](https://img.shields.io/badge/Angular-A21CAF?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-235A97?style=flat-square&logo=typescript&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-334155?style=flat-square)
 
-Os repositórios fixados abaixo concentram os projetos atuais que melhor representam essa combinação de desenvolvimento full stack, modernização e qualidade de software.
+No ERP, escrevi testes com Jasmine e Karma, automatizei o fluxo de login com Cypress e cobri regras de cadastro com MSTest.
+
+**Projetos próprios**
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![EF Core](https://img.shields.io/badge/EF%20Core-432874?style=flat-square) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-9A3412?style=flat-square&logo=rabbitmq&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-334155?style=flat-square&logo=opentelemetry&logoColor=white)
