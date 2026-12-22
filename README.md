@@ -1,27 +1,15 @@
 <div align="center">
 
-<a href="https://muriloai.dev.br/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" width="100%" alt="Murilo de Abreu Inácio — Desenvolvedor Full Stack .NET e Angular" />
-  </picture>
-</a>
+<a href="https://muriloai.dev.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero-dark.svg" width="100%" alt="Murilo de Abreu Inácio — Desenvolvedor Full Stack .NET e Angular" /></picture></a>
 
 <br /><br />
 
-<a href="https://muriloai.dev.br/">
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-muriloai.dev.br-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio muriloai.dev.br" />
-</a>
-<a href="https://www.linkedin.com/in/muriloabreuinacio/">
-  <img src="https://img.shields.io/badge/LinkedIn-muriloabreuinacio-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8+PC9zdmc+" alt="LinkedIn" />
-</a>
-<a href="mailto:contato@muriloai.dev.br">
-  <img src="https://img.shields.io/badge/E--mail-contato%40muriloai.dev.br-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
-</a>
-<a href="https://learn.microsoft.com/pt-br/credentials/certifications/azure-fundamentals/">
-  <img src="https://img.shields.io/badge/Microsoft_Certified-AZ--900-2563EB?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMy4wNSA0LjI0TDYuNTYgMTguMDUgMiAxOGw1LjA5LTguNzYgNS45Ni01em0uNyAxLjA5TDEwLjk3IDEzbDUuMyA2LjIxTDYuNjggMjBoMTUuMzJsLTguMjUtMTQuNjd6Ii8+PC9zdmc+" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" />
-</a>
+<p align="center">
+  <a href="https://muriloai.dev.br/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-muriloai.dev.br-6D28D9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfólio muriloai.dev.br" /></a>
+  <a href="https://www.linkedin.com/in/muriloabreuinacio/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
+  <a href="mailto:contato@muriloai.dev.br"><img src="https://img.shields.io/badge/E--mail-Contato-1E293B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="E-mail contato@muriloai.dev.br" /></a>
+  <a href="https://learn.microsoft.com/pt-br/credentials/certifications/azure-fundamentals/"><img src="https://img.shields.io/badge/Azure-AZ--900-2563EB?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMy4wNSA0LjI0TDYuNTYgMTguMDUgMiAxOGw1LjA5LTguNzYgNS45Ni01em0uNyAxLjA5TDEwLjk3IDEzbDUuMyA2LjIxTDYuNjggMjBoMTUuMzJsLTguMjUtMTQuNjd6Ii8+PC9zdmc+" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" /></a>
+</p>
 
 </div>
 
@@ -271,32 +259,13 @@ Organizada por contexto real de uso, separando o que foi entregue em produção 
 
 ## Atividade no GitHub
 
-<div align="center">
-  <a href="https://github.com/muriloai">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=muriloai&show_icons=true&include_all_commits=true&show=contributions&hide_rank=true&hide=stars,contribs,issues&custom_title=Atividade%20no%20GitHub&title_color=A78BFA&icon_color=60A5FA&text_color=E2E8F0&bg_color=0D1117&border_color=2E255D&border_radius=10" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=muriloai&show_icons=true&include_all_commits=true&show=contributions&hide_rank=true&hide=stars,contribs,issues&custom_title=Atividade%20no%20GitHub&title_color=6D28D9&icon_color=2563EB&text_color=1E293B&bg_color=FFFFFF&border_color=DDD6FE&border_radius=10" />
-      <img height="158" src="https://github-stats-extended.vercel.app/api?username=muriloai&show_icons=true&include_all_commits=true&show=contributions&hide_rank=true&hide=stars,contribs,issues&custom_title=Atividade%20no%20GitHub&title_color=A78BFA&icon_color=60A5FA&text_color=E2E8F0&bg_color=0D1117&border_color=2E255D&border_radius=10" alt="Atividade no GitHub de Murilo de Abreu Inácio" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/muriloai?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=muriloai&layout=compact&langs_count=6&hide=powershell&custom_title=Linguagens%20no%20GitHub&title_color=A78BFA&text_color=E2E8F0&bg_color=0D1117&border_color=2E255D&border_radius=10" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=muriloai&layout=compact&langs_count=6&hide=powershell&custom_title=Linguagens%20no%20GitHub&title_color=6D28D9&text_color=1E293B&bg_color=FFFFFF&border_color=DDD6FE&border_radius=10" />
-      <img height="158" src="https://github-stats-extended.vercel.app/api/top-langs/?username=muriloai&layout=compact&langs_count=6&hide=powershell&custom_title=Linguagens%20no%20GitHub&title_color=A78BFA&text_color=E2E8F0&bg_color=0D1117&border_color=2E255D&border_radius=10" alt="Linguagens mais usadas no GitHub" />
-    </picture>
-  </a>
-</div>
+<p align="center">
+  <a href="https://github.com/muriloai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=muriloai&amp;show_icons=true&amp;include_all_commits=true&amp;show=contributions&amp;hide_rank=true&amp;hide=stars,contribs,issues&amp;card_width=380&amp;custom_title=Atividade%20no%20GitHub&amp;title_color=A78BFA&amp;icon_color=60A5FA&amp;text_color=E2E8F0&amp;bg_color=0D1117&amp;border_color=2E255D&amp;border_radius=10" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=muriloai&amp;show_icons=true&amp;include_all_commits=true&amp;show=contributions&amp;hide_rank=true&amp;hide=stars,contribs,issues&amp;card_width=380&amp;custom_title=Atividade%20no%20GitHub&amp;title_color=6D28D9&amp;icon_color=2563EB&amp;text_color=1E293B&amp;bg_color=FFFFFF&amp;border_color=DDD6FE&amp;border_radius=10" /><img width="48%" src="https://github-stats-extended.vercel.app/api?username=muriloai&amp;show_icons=true&amp;include_all_commits=true&amp;show=contributions&amp;hide_rank=true&amp;hide=stars,contribs,issues&amp;card_width=380&amp;custom_title=Atividade%20no%20GitHub&amp;title_color=A78BFA&amp;icon_color=60A5FA&amp;text_color=E2E8F0&amp;bg_color=0D1117&amp;border_color=2E255D&amp;border_radius=10" alt="Atividade no GitHub de Murilo de Abreu Inácio" /></picture></a>
+  <a href="https://github.com/muriloai?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=muriloai&amp;layout=compact&amp;langs_count=6&amp;hide=powershell&amp;card_width=380&amp;custom_title=Linguagens%20no%20GitHub&amp;title_color=A78BFA&amp;text_color=E2E8F0&amp;bg_color=0D1117&amp;border_color=2E255D&amp;border_radius=10" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=muriloai&amp;layout=compact&amp;langs_count=6&amp;hide=powershell&amp;card_width=380&amp;custom_title=Linguagens%20no%20GitHub&amp;title_color=6D28D9&amp;text_color=1E293B&amp;bg_color=FFFFFF&amp;border_color=DDD6FE&amp;border_radius=10" /><img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=muriloai&amp;layout=compact&amp;langs_count=6&amp;hide=powershell&amp;card_width=380&amp;custom_title=Linguagens%20no%20GitHub&amp;title_color=A78BFA&amp;text_color=E2E8F0&amp;bg_color=0D1117&amp;border_color=2E255D&amp;border_radius=10" alt="Linguagens mais usadas no GitHub" /></picture></a>
+</p>
 
 <br />
 
 <div align="center">
-  <a href="https://muriloai.dev.br/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-      <img src="./assets/footer-dark.svg" width="100%" alt="MAI dev — Murilo de Abreu Inácio" />
-    </picture>
-  </a>
+  <a href="https://muriloai.dev.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img src="./assets/footer-dark.svg" width="100%" alt="MAI dev — Murilo de Abreu Inácio" /></picture></a>
 </div>
