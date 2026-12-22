@@ -52,4 +52,4 @@ Em sistemas existentes, atuo em melhorias incrementais, preservando os fluxos co
 
 ## Formação e certificação
 
-Análise e Desenvolvimento de Sistemas pela Fatec Mogi Mirim · Pós-graduação em Big Data Analytics · Microsoft Azure Fundamentals (AZ-900).
+Análise e Desenvolvimento de Sistemas pela Fatec · Pós-graduação em Big Data Analytics · Microsoft Azure Fundamentals (AZ-900).
