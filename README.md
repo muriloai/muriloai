@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://muriloai.dev.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero-dark.svg" width="100%" alt="MAI dev — Full Stack .NET e Angular — Sistemas que continuam funcionando enquanto mudam." /></picture></a>
+  <a href="https://muriloai.dev.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" /><img src="./assets/banner-dark.png" width="100%" alt="MAI dev: Full Stack .NET e Angular. Sistemas que continuam funcionando enquanto mudam." /></picture></a>
 </p>
 
 <p align="center">
@@ -127,30 +127,23 @@ Separada por contexto real de uso entre produção, projetos próprios e estudos
 
 ## Formação &amp; credenciais
 
-<table>
-  <tr>
-    <td width="46%" valign="top">
-      <strong>Formação Acadêmica</strong>
-      <br /><br />
-      <ul>
-        <li><strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong><br /><sub>Fatec Mogi Mirim · 2012 – 2017</sub></li>
-        <li><strong>Pós-graduação em Big Data Analytics</strong><br /><sub>Faculdade Metropolitana · 2021 – 2022</sub></li>
-        <li><strong>Técnico em Desenvolvimento de Sistemas</strong><br /><sub>ETEC João Maria Stevanatto · 2009 – 2011</sub></li>
-      </ul>
-    </td>
-    <td width="54%" valign="top">
-      <strong>Certificações em Destaque</strong>
-      <br /><br />
-      <ul>
-        <li><strong>AZ-900 · Microsoft Certified: Azure Fundamentals</strong> — <sub>Microsoft · 2026</sub></li>
-        <li><strong>Angular v14 Certified · Top 25% Global</strong> — <sub>TestDome · 2024</sub></li>
-        <li><strong>TDD · Desenvolvimento Guiado por Testes (95,2%)</strong> — <sub>ITA · 2024</sub></li>
-        <li><strong>ASP.NET Core: SOLID &amp; Clean Architecture</strong> — <sub>Packt · 2026</sub></li>
-        <li><strong>CS50x · Introduction to Computer Science</strong> — <sub>Harvard · 2026</sub></li>
-        <li><strong>Foundational C#</strong> — <sub>Microsoft &amp; freeCodeCamp · 2026</sub></li>
-        <li><strong>Spec-Driven Development &amp; GitHub Spec Kit</strong> — <sub>Microsoft · 2026</sub></li>
-        <li><strong>Google AI Professional Certificate</strong> — <sub>Google · 2026</sub></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### Formação acadêmica
+
+| Formação | Instituição |
+| --- | --- |
+| **Pós-graduação em Big Data Analytics** | Faculdade Metropolitana |
+| **Tecnólogo em Análise e Desenvolvimento de Sistemas** | Fatec |
+| **Técnico em Desenvolvimento de Sistemas** | ETEC |
+
+### Certificações em destaque
+
+| Credencial | Emissor | Ano |
+| --- | --- | :---: |
+| **AZ-900: Azure Fundamentals** | Microsoft | `2026` |
+| **Angular v14 Certified** *(Top 25% Global)* | TestDome | `2024` |
+| **TDD: Desenvolvimento Guiado por Testes** *(95,2%)* | ITA | `2024` |
+| **ASP.NET Core: SOLID &amp; Clean Architecture** | Packt | `2026` |
+| **CS50x: Introduction to Computer Science** | Harvard | `2026` |
+| **Foundational C#** | Microsoft / freeCodeCamp | `2026` |
+| **Spec-Driven Development &amp; GitHub Spec Kit** | Microsoft | `2026` |
+| **Google AI Professional Certificate** | Google | `2026` |
