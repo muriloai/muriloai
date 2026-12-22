@@ -27,7 +27,7 @@
 
 Minha trajetória combina desenvolvimento full stack, análise de sistemas e automação. Já trabalhei em software corporativo em operação, ferramentas internas e produtos web. Participo do ciclo completo: entender regras e impacto, implementar em interface, API e banco de dados, criar testes e validar o comportamento com as pessoas de negócio.
 
-Gosto de modernizar sistemas por etapas, preservando os fluxos que funcionam e reduzindo o custo de manutenção. Em projetos próprios, uso IA como apoio à implementação e mantenho a direção técnica: escopo, critérios de aceite, revisão e validação.
+Em sistemas existentes, atuo em melhorias incrementais, preservando os fluxos consolidados e avaliando os impactos de manutenção. Em projetos próprios, utilizo IA como apoio à implementação, com escopo definido, critérios de aceite e revisão das alterações.
 
 ## Experiência aplicada
 
