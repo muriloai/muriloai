@@ -3,7 +3,7 @@
 # Murilo de Abreu Inácio
 
 **Analista de Sistemas · Desenvolvedor Full Stack**  
-.NET e C# · Angular e TypeScript · APIs · Dados · Testes
+C#/.NET · Angular/TypeScript · APIs · SQL Server · Testes
 
 [Portfólio](https://muriloai.dev.br/) · [LinkedIn](https://www.linkedin.com/in/muriloabreuinacio/) · [E-mail](mailto:contato@muriloai.dev.br)
 
@@ -23,33 +23,16 @@
 
 ---
 
-## Perfil
+## Atuação profissional
 
-Minha trajetória combina desenvolvimento full stack, análise de sistemas e automação. Já trabalhei em software corporativo em operação, ferramentas internas e produtos web. Participo do ciclo completo: entender regras e impacto, implementar em interface, API e banco de dados, criar testes e validar o comportamento com as pessoas de negócio.
+Desenvolvimento e evolução de sistemas de negócio em produção, com atuação entre análise de regras, interfaces, APIs, bancos de dados, testes e validação funcional.
 
-Em sistemas existentes, atuo em melhorias incrementais, preservando os fluxos consolidados e avaliando os impactos de manutenção. Em projetos próprios, utilizo IA como apoio à implementação, com escopo definido, critérios de aceite e revisão das alterações.
+- **ERP para operadoras de saúde:** análise e solução de ordens de serviço em Angular, C# e SQL Server, acompanhando dependências da interface ao back-end e validando mudanças com a área de negócio. Participei da evolução de Angular 7 para 14.
+- **Evolução transversal e testes:** formulários dinâmicos orientados por metadados, validação centralizada de processos remotos e envio seguro de e-mail. Criei e mantive mais de 140 cenários Jasmine/Karma e testes de regras no back-end com MSTest.
+- **Sistemas de transporte:** integração com PagSeguro em PHP e MySQL e participação no redesenho relacional do painel de cargas, em colaboração com a equipe.
+- **Sites em produção:** configurei CI/CD com GitHub Actions e verificações de qualidade de código, acessibilidade e SEO nos sites que administro.
 
-## Experiência aplicada
+## Formação
 
-- **ERP para operadoras de saúde:** análise e solução de ordens de serviço em Angular, C# e SQL Server, da investigação de dependências à homologação com a área de negócio.
-- **Evolução da aplicação:** participei da evolução de Angular 7 para 14, desenvolvi formulários dinâmicos orientados por metadados e centralizei a validação remota e o envio de e-mail, com bloqueio de disparos em desenvolvimento e homologação.
-- **Qualidade:** criei e mantive mais de 140 cenários de testes de front-end com Jasmine e Karma e testes de regras no back-end com MSTest.
-- **Produtos de transporte:** participei do redesenho do modelo relacional de um painel de cargas e implementei integração com PagSeguro em PHP e MySQL, incluindo registros de operação e proteção contra recargas duplicadas.
-- **Automação de produção:** desenvolvi ferramentas para organizar textos de letterings e legendas multilíngues em fluxos de edição de vídeo, reduzindo etapas manuais e retrabalho.
-- **Sites e entrega contínua:** mantenho sites em produção e configurei fluxos de CI/CD e verificações de código, acessibilidade e SEO com GitHub Actions.
-
-## Projetos em desenvolvimento e demonstração
-
-- **[Modernização de cobranças](https://github.com/muriloai/cobranca-web-dotnet)** — evolução incremental de ASP.NET MVC 5 para ASP.NET Core e Angular, mantendo a integração com SQL Server.
-- **[Validação de guias médicas](https://github.com/muriloai/healthcare-claims-api)** — demonstração de API em .NET 10 com dados fictícios, isolamento por prestador e testes de integração.
-- **[Orquestração de pedidos](https://github.com/muriloai/order-orchestrator)** — demonstração com .NET, RabbitMQ, processamento idempotente e rastreamento com OpenTelemetry.
-- **[Tabulação de pesquisas](https://github.com/muriloai/survey-data-entry)** — aplicação desktop em C# e Windows Forms para estruturar e revisar dados de pesquisa.
-
-## Tecnologias
-
-**Experiência profissional:** C#, .NET Framework, ASP.NET Web API, SQL Server, Angular, TypeScript, RxJS, Jasmine, Karma, MSTest, PHP e MySQL.  
-**Projetos e estudos:** ASP.NET Core, EF Core, .NET 10, Astro, GitHub Actions, Docker, RabbitMQ e OpenTelemetry.
-
-## Formação e certificação
-
-Análise e Desenvolvimento de Sistemas pela Fatec · Pós-graduação em Big Data Analytics · Microsoft Azure Fundamentals (AZ-900).
+Análise e Desenvolvimento de Sistemas · Fatec  
+Pós-graduação em Big Data Analytics · Microsoft Azure Fundamentals (AZ-900)
