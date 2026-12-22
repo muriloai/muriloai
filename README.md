@@ -23,16 +23,4 @@ C#/.NET · Angular/TypeScript · APIs · SQL Server · Testes
 
 ---
 
-## Atuação profissional
-
-Desenvolvimento e evolução de sistemas de negócio em produção, com atuação entre análise de regras, interfaces, APIs, bancos de dados, testes e validação funcional.
-
-- **ERP para operadoras de saúde:** análise e solução de ordens de serviço em Angular, C# e SQL Server, acompanhando dependências da interface ao back-end e validando mudanças com a área de negócio. Participei da evolução de Angular 7 para 14.
-- **Evolução transversal e testes:** formulários dinâmicos orientados por metadados, validação centralizada de processos remotos e envio seguro de e-mail. Criei e mantive mais de 140 cenários Jasmine/Karma e testes de regras no back-end com MSTest.
-- **Sistemas de transporte:** integração com PagSeguro em PHP e MySQL e participação no redesenho relacional do painel de cargas, em colaboração com a equipe.
-- **Sites em produção:** configurei CI/CD com GitHub Actions e verificações de qualidade de código, acessibilidade e SEO nos sites que administro.
-
-## Formação
-
-Análise e Desenvolvimento de Sistemas · Fatec  
-Pós-graduação em Big Data Analytics · Microsoft Azure Fundamentals (AZ-900)
+Desenvolvimento full stack e evolução de sistemas de negócio, com atuação em aplicações web, APIs, bancos de dados relacionais e testes.
