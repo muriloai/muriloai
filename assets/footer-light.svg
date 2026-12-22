@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="MAI dev — Murilo de Abreu Inácio">
+  <defs>
+    <linearGradient id="f-bg-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FAF9FF"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1ECFF"/>
+    </linearGradient>
+    <linearGradient id="f-bar-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <clipPath id="f-clip-l">
+      <rect x="1" y="1" width="1198" height="82" rx="12"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#f-clip-l)">
+    <rect width="1200" height="84" fill="url(#f-bg-l)"/>
+    <text x="40" y="42" class="sans" font-size="22" font-weight="800" letter-spacing="1.2" fill="url(#f-bar-l)">MAI</text>
+    <text x="90" y="41" class="mono" font-size="12" font-weight="600" fill="#475569">&lt;dev&gt;</text>
+    <text x="40" y="62" class="sans" font-size="12.5" fill="#475569">Murilo de Abreu Inácio · São Paulo, SP · Brasil</text>
+    <text x="1160" y="40" text-anchor="end" class="sans" font-size="13.5" font-weight="600" fill="#0F172A">Evoluindo sistemas de negócio da interface ao banco de dados.</text>
+    <text x="1160" y="60" text-anchor="end" class="mono" font-size="11.5" fill="#6D28D9">muriloai.dev.br · contato@muriloai.dev.br</text>
+    <rect x="0" y="80" width="1200" height="4" fill="url(#f-bar-l)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="82" rx="12" fill="none" stroke="#DDD6FE" stroke-width="1"/>
+</svg>

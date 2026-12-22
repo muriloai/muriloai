@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Murilo de Abreu Inácio — Desenvolvedor Full Stack .NET e Angular">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1022"/>
+      <stop offset="52%" stop-color="#141133"/>
+      <stop offset="100%" stop-color="#1D1142"/>
+    </linearGradient>
+    <radialGradient id="glow-purple" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="12%" cy="92%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="mai-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8B5CF6" stroke-width="0.6" stroke-opacity="0.11"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="308" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+      @keyframes pulseNode {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .pulse-1 { animation: pulseNode 3.4s ease-in-out infinite; }
+      .pulse-2 { animation: pulseNode 4.2s ease-in-out 1.1s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Background -->
+    <rect width="1200" height="310" fill="url(#bg-dark)"/>
+    <rect width="1200" height="310" fill="url(#grid-dark)"/>
+    <rect width="1200" height="310" fill="url(#glow-purple)"/>
+    <rect width="1200" height="310" fill="url(#glow-blue)"/>
+
+    <!-- Top signature accent bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accent-bar)"/>
+
+    <!-- Subtle circuit lines (brand signature) -->
+    <g fill="none" stroke="url(#line-grad)" stroke-width="1.3">
+      <path d="M 0 112 L 32 112"/>
+      <path d="M 650 54 L 748 54 L 774 80 L 814 80"/>
+      <path d="M 730 278 L 776 278 L 798 256 L 822 256"/>
+    </g>
+    <circle cx="814" cy="80" r="3.2" fill="#A78BFA" class="pulse-1"/>
+    <circle cx="730" cy="278" r="2.8" fill="#60A5FA" class="pulse-2"/>
+
+    <!-- Left column: Positioning & Identity -->
+    <!-- Eyebrow pill -->
+    <rect x="52" y="38" width="340" height="26" rx="13" fill="#1E1848" stroke="#4C3A91" stroke-width="1"/>
+    <circle cx="68" cy="51" r="4" fill="#A78BFA" class="pulse-1"/>
+    <text x="80" y="55" class="mono" font-size="11" font-weight="600" letter-spacing="1.1" fill="#C4B5FD">FULL STACK · .NET &amp; ANGULAR · SP, BR</text>
+
+    <!-- Main Name -->
+    <text x="52" y="114" class="sans" font-size="40" font-weight="700" letter-spacing="-0.6" fill="#F8FAFC">Murilo de Abreu Inácio</text>
+
+    <!-- Signature Tagline -->
+    <text x="52" y="152" class="sans" font-size="19" font-weight="600" fill="#DDD6FE">Sistemas que continuam funcionando enquanto mudam.</text>
+
+    <!-- Technical focus subtitle -->
+    <text x="52" y="186" class="sans" font-size="14" fill="#94A3B8">Engenharia de sistemas corporativos, APIs REST em C#/.NET, interfaces Angular/TypeScript e SQL Server.</text>
+
+    <!-- Subtle separator -->
+    <line x1="52" y1="208" x2="764" y2="208" stroke="#312764" stroke-width="1"/>
+
+    <!-- Proof metric chips -->
+    <g>
+      <rect x="52" y="226" width="262" height="44" rx="10" fill="#131633" fill-opacity="0.88" stroke="#2F2960" stroke-width="1"/>
+      <text x="68" y="244" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#A78BFA">EXPERIÊNCIA EM ERP</text>
+      <text x="68" y="261" class="sans" font-size="12.5" font-weight="600" fill="#F1F5F9">3 anos e 4 meses · Jr → Pleno</text>
+
+      <rect x="328" y="226" width="212" height="44" rx="10" fill="#131633" fill-opacity="0.88" stroke="#2F2960" stroke-width="1"/>
+      <text x="344" y="244" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#60A5FA">MODERNIZAÇÃO &amp; QA</text>
+      <text x="344" y="261" class="sans" font-size="12.5" font-weight="600" fill="#F1F5F9">Angular 7 → 14 · +140 testes</text>
+
+      <rect x="554" y="226" width="210" height="44" rx="10" fill="#131633" fill-opacity="0.88" stroke="#2F2960" stroke-width="1"/>
+      <text x="570" y="244" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#A78BFA">CREDENCIAIS</text>
+      <text x="570" y="261" class="sans" font-size="12.5" font-weight="600" fill="#F1F5F9">AZ-900 · Angular Top 25%</text>
+    </g>
+
+    <!-- Right column: Brand Mark + Full Stack Architecture Blueprint -->
+    <!-- Brand Mark MAI <dev> -->
+    <text x="1148" y="64" text-anchor="end" class="sans" font-size="34" font-weight="800" letter-spacing="1.5" fill="url(#mai-grad)">MAI</text>
+    <text x="1146" y="81" text-anchor="end" class="mono" font-size="11.5" font-weight="600" letter-spacing="1" fill="#94A3B8">&lt;dev&gt;</text>
+
+    <!-- Architecture stack layers -->
+    <!-- Vertical connector spine -->
+    <line x1="846" y1="146" x2="846" y2="238" stroke="url(#accent-bar)" stroke-width="1.6" stroke-dasharray="3 3" stroke-opacity="0.7"/>
+
+    <!-- Layer 1: Front-end -->
+    <rect x="822" y="102" width="326" height="48" rx="10" fill="#121735" fill-opacity="0.92" stroke="#362C6E" stroke-width="1"/>
+    <circle cx="846" cy="126" r="5" fill="#A855F7"/>
+    <text x="864" y="122" class="mono" font-size="10" font-weight="700" letter-spacing="0.9" fill="#C4B5FD">INTERFACE · FRONT-END</text>
+    <text x="864" y="139" class="sans" font-size="12.5" fill="#E2E8F0">Angular · TypeScript · RxJS · SCSS</text>
+
+    <!-- Layer 2: Back-end & APIs -->
+    <rect x="822" y="162" width="326" height="48" rx="10" fill="#121735" fill-opacity="0.92" stroke="#2D3E78" stroke-width="1"/>
+    <circle cx="846" cy="186" r="5" fill="#6366F1"/>
+    <text x="864" y="182" class="mono" font-size="10" font-weight="700" letter-spacing="0.9" fill="#93C5FD">SERVIÇOS · BACK-END &amp; APIS</text>
+    <text x="864" y="199" class="sans" font-size="12.5" fill="#E2E8F0">C# · .NET Framework &amp; .NET 8/10 · REST</text>
+
+    <!-- Layer 3: Data & Quality -->
+    <rect x="822" y="222" width="326" height="48" rx="10" fill="#121735" fill-opacity="0.92" stroke="#26437A" stroke-width="1"/>
+    <circle cx="846" cy="246" r="5" fill="#3B82F6"/>
+    <text x="864" y="242" class="mono" font-size="10" font-weight="700" letter-spacing="0.9" fill="#93C5FD">DADOS · TESTES &amp; ENTREGA</text>
+    <text x="864" y="259" class="sans" font-size="12.5" fill="#E2E8F0">SQL Server · EF Core · xUnit/MSTest · CI</text>
+  </g>
+
+  <!-- Outer subtle border -->
+  <rect x="1" y="1" width="1198" height="308" rx="16" fill="none" stroke="#2E255D" stroke-width="1.2"/>
+</svg>
