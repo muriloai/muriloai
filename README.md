@@ -13,11 +13,11 @@
 
 Sou Murilo, desenvolvedor full stack com experiência na evolução de sistemas corporativos em **C#/.NET, Angular e SQL Server**. Trabalho do banco de dados à interface, investigando o impacto de mudanças em regras de negócio e validando com quem conhece a operação.
 
-- **Modernização de ERP.** Conduzi a migração gradual do Angular 7 ao 14 e desenvolvi componentes que montavam formulários a partir dos metadados das APIs. No back-end, usei reflexão em C# para centralizar validações repetidas em processos remotos e acompanhei a homologação com a especialista de negócio.
-- **Qualidade e operação.** Padronizei o tratamento de exceções para manter os detalhes técnicos nos logs e centralizei o envio de e-mails com proteção por ambiente. Criei e mantive mais de 140 cenários de teste no front-end e automatizei o fluxo de login com Cypress.
+- **Modernização de ERP.** Em um ERP para operadoras de saúde, conduzi a migração gradual do Angular 7 ao 14 e desenvolvi componentes que montavam formulários a partir dos metadados das APIs. No back-end, usei reflexão em C# para centralizar validações compartilhadas entre processos remotos e acompanhei a homologação com a especialista de negócio.
+- **Qualidade e operação.** Padronizei o tratamento de exceções para preservar os detalhes técnicos nos logs e centralizei o envio de e-mails com proteção por ambiente. Trabalhei na criação e manutenção de mais de 140 cenários de teste no front-end, principalmente com Jasmine e Karma, e automatizei o fluxo de login com Cypress.
 - **Integrações e automação.** Em uma plataforma de fretes, remodelei o banco MySQL em colaboração com a equipe e integrei o PagSeguro, usando o identificador de cada recarga para impedir crédito em duplicidade. Também desenvolvi ferramentas operacionais em Windows Forms e publiquei sites em Astro com checagens automatizadas de qualidade e entrega via GitHub Actions.
 
-Nos projetos próprios, desenvolvo APIs e aplicações com **ASP.NET Core em .NET 8 e .NET 10**.
+Nos projetos próprios, desenvolvo APIs e aplicações com **ASP.NET Core (.NET 8 e .NET 10)**, **Entity Framework Core**, **xUnit**, **RabbitMQ**, **Docker** e **OpenTelemetry**.
 
 ## Tecnologias
 
