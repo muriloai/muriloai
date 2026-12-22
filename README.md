@@ -50,10 +50,6 @@ Em sistemas existentes, atuo em melhorias incrementais, preservando os fluxos co
 **Experiência profissional:** C#, .NET Framework, ASP.NET Web API, SQL Server, Angular, TypeScript, RxJS, Jasmine, Karma, MSTest, PHP e MySQL.  
 **Projetos e estudos:** ASP.NET Core, EF Core, .NET 10, Astro, GitHub Actions, Docker, RabbitMQ e OpenTelemetry.
 
-Tenho formação superior em Análise e Desenvolvimento de Sistemas pela Fatec, pós-graduação em Big Data Analytics e certificação Microsoft Azure Fundamentals (AZ-900). Também concluí formação em TDD pelo ITA.
+## Formação e certificação
 
-Tenho interesse em aprofundar aplicações com LLMs e RAG, especialmente para conectar documentação e regras de negócio a ERPs e fluxos de desenvolvimento.
-
----
-
-**São Paulo, SP** · Aberto a oportunidades em desenvolvimento full stack, back-end .NET e análise de sistemas. Disponível para trabalho remoto no Brasil ou híbrido em São Paulo.
+Análise e Desenvolvimento de Sistemas pela Fatec Mogi Mirim · Pós-graduação em Big Data Analytics · Microsoft Azure Fundamentals (AZ-900).
