@@ -6,7 +6,7 @@
   <a href="https://muriloai.dev.br/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-5E3AA8?style=for-the-badge" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/muriloabreuinacio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:contato@muriloai.dev.br"><img src="https://img.shields.io/badge/E--mail-34445A?style=for-the-badge" alt="E-mail" /></a>
-  <a href="https://learn.microsoft.com/pt-br/credentials/certifications/azure-fundamentals/"><img src="https://img.shields.io/badge/Azure%20AZ--900-275280?style=for-the-badge" alt="Azure AZ-900" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/murilo-abreu-inacio/D4E07B4B8DF7D098?sharingId=5F33412963844242"><img src="https://img.shields.io/badge/Azure%20AZ--900-275280?style=for-the-badge" alt="Azure AZ-900" /></a>
 </p>
 
 ## Sobre mim
